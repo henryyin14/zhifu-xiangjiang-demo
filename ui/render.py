@@ -296,6 +296,36 @@ div[data-testid="stLayoutWrapper"]:has(.stTextArea) {
   h1 { font-size: 1.72rem; }
   .hero-subtitle { font-size: 0.98rem; }
 }
+.mirror-edition-banner {
+  background: #F3F9F7;
+  border: 1px solid #C6DDD7;
+  border-left: 5px solid #C48A25;
+  border-radius: 12px;
+  padding: 0.72rem 0.95rem;
+  margin: 0.55rem 0 0.65rem;
+  color: #1F3A40;
+  font-size: 0.9rem;
+  line-height: 1.58;
+}
+.mirror-edition-banner strong { color: #0E4C4F; }
+.mirror-edition-banner a {
+  color: #0E4C4F;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.mirror-edition-banner a:hover { color: #1E6F6A; }
+.mirror-edition-en {
+  color: #4D6268;
+  font-size: 0.84rem;
+  margin-top: 0.25rem;
+}
+.mirror-edition-banner code {
+  background: rgba(14,76,79,0.08);
+  padding: 0.08rem 0.32rem;
+  border-radius: 5px;
+  font-size: 0.84em;
+}
 </style>
 """
 
@@ -695,6 +725,20 @@ def render_app() -> None:
         f'<span class="meta-chip">{_esc(chip)}</span>' for chip in META_CHIPS
     )
     st.markdown(f'<div class="meta-row">{chips}</div>', unsafe_allow_html=True)
+    st.markdown(
+        '<div class="mirror-edition-banner">'
+        '<strong>完整正式版前端（更多功能 · 更多動效 · 深色模式）：</strong>'
+        '本頁為免登入線上快速體驗版（主線 Streamlit）；'
+        '完整正式版前端已收錄於我們分享的公開 GitHub 倉庫（<code>design/apple-prototype/</code>），'
+        '包含本機 PDF／DOCX／TXT 文件防騙掃描、8 節香港防騙指南、更多互動動效（含開關）與深色模式。'
+        '👉 <a href="https://github.com/henryyin14/zhifu-xiangjiang-demo/tree/main/design/apple-prototype" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫查看與啟動</a>'
+        '<div class="mirror-edition-en">'
+        'Full-featured frontend (local PDF/DOCX/TXT scan, 8-section anti-scam guide, enhanced animations &amp; Dark Mode) is in our shared GitHub repo: '
+        '<a href="https://github.com/henryyin14/zhifu-xiangjiang-demo" target="_blank" rel="noopener noreferrer">henryyin14/zhifu-xiangjiang-demo</a> (<code>design/apple-prototype/</code>).'
+        '</div>'
+        '</div>',
+        unsafe_allow_html=True,
+    )
     st.toggle(LARGE_FONT_TOGGLE, key="c_large_font")
 
     with st.container(border=True):
