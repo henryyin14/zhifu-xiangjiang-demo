@@ -2,8 +2,13 @@
 
 **Team CLYM** · Hong Kong AI Agents Challenge · Open Track – Student Group · **`OC-SS-1095`**
 
-- **Live Online Demo (Optional #1 — Streamlit Cloud, no login required):** https://zhifu-xiangjiang-clym.streamlit.app
-- **Full High-Fidelity Frontend Edition (included in this repo):** [`design/apple-prototype/`](design/apple-prototype/) — richer local-first features, enhanced interactive animations with a motion toggle, and **Dark Mode**.
+## 評委 30 秒快速試用 / 30-Second Quick Start for Judges
+
+- **線上免登入體驗（Optional #1 / Live Demo）**：https://zhifu-xiangjiang-clym.streamlit.app
+  - 直接打開即可測試 6 個香港虛構短訊示例、自定義輸入、本機脫敏護盾、3 個離線取證工具與 5 步 Agent 軌跡。
+- **完整正式版前端（Full Frontend Edition）**：[`design/apple-prototype/`](design/apple-prototype/)
+  - 支援本機 PDF／DOCX／TXT 文件防騙掃描、8 節香港防騙指南、更多互動動效與開關、以及**深色模式 / Dark Mode**。
+  - 一行啟動：`python3 -X utf8 -B design/apple-prototype/app/serve.py`
 
 This repository is the clean, minimal public runtime mirror shared for competition evaluation. It contains both runnable frontends backed by the same local privacy shield and offline verification modules (no `.env`, secrets, internal drafts, or personal data).
 
