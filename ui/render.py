@@ -727,14 +727,13 @@ def render_app() -> None:
     st.markdown(f'<div class="meta-row">{chips}</div>', unsafe_allow_html=True)
     st.markdown(
         '<div class="mirror-edition-banner">'
-        '<strong>完整正式版前端（更多功能 · 更多動效 · 深色模式）：</strong>'
-        '本頁為免登入線上快速體驗版（主線 Streamlit）；'
-        '完整正式版前端已收錄於我們分享的公開 GitHub 倉庫（<code>design/apple-prototype/</code>），'
-        '包含本機 PDF／DOCX／TXT 文件防騙掃描、8 節香港防騙指南、更多互動動效（含開關）與深色模式。'
-        '👉 <a href="https://github.com/henryyin14/zhifu-xiangjiang-demo/tree/main/design/apple-prototype" target="_blank" rel="noopener noreferrer">前往 GitHub 倉庫查看與啟動</a>'
+        '<strong>正式版前端提示：</strong>'
+        '本頁為免登入線上快速試用版。完整正式版前端收錄於公開 GitHub 倉庫 <code>design/apple-prototype</code>，'
+        '支援本機文件防騙掃描、防騙指南、更多互動動效與深色模式。'
+        '👉 <a href="https://github.com/henryyin14/zhifu-xiangjiang-demo/tree/main/design/apple-prototype" target="_blank" rel="noopener noreferrer">前往 GitHub 查看</a>'
         '<div class="mirror-edition-en">'
-        'Full-featured frontend (local PDF/DOCX/TXT scan, 8-section anti-scam guide, enhanced animations &amp; Dark Mode) is in our shared GitHub repo: '
-        '<a href="https://github.com/henryyin14/zhifu-xiangjiang-demo" target="_blank" rel="noopener noreferrer">henryyin14/zhifu-xiangjiang-demo</a> (<code>design/apple-prototype/</code>).'
+        'Full frontend with local document scanning, anti-scam guide, enhanced animations, and Dark Mode: '
+        '<a href="https://github.com/henryyin14/zhifu-xiangjiang-demo" target="_blank" rel="noopener noreferrer">henryyin14/zhifu-xiangjiang-demo</a> · <code>design/apple-prototype</code>.'
         '</div>'
         '</div>',
         unsafe_allow_html=True,
